@@ -3,6 +3,11 @@
 All notable changes to **Cyberpunk RED - Combat HUD** are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-11-28
+
+### Fixed
+- An error in a HUD click, right-click or change (a failed roll or update) no longer goes unseen: the player gets a short notification, the console gets one entry with the details, and the HUD keeps working.
+
 ## [1.0.0 Combat Tools edition] - 2026-11-13
 
 Forked from Cyberpunk RED - Combat HUD 1.1.3 by Vec97 as its own module, `cpr-combat-hud-ct`.

@@ -2,7 +2,7 @@
   "id": "cpr-combat-hud-ct",
   "title": "Cyberpunk RED - Combat HUD (Combat Tools edition)",
   "description": "A fork of Vec97's Cyberpunk RED - Combat HUD for tables that fight through Pneuma's Combat Tools: the GM chooses who can start attacks from the HUD (by default only the GM). HP, armor, stats, skills, role abilities, netrunning, reloading and equipping stay for everyone.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "Vec97",
