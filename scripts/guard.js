@@ -20,21 +20,16 @@ function logFailure(error) {
  * event.preventDefault()) still happens during the event's dispatch.
  *
  * @param {(event: Event) => unknown} handler
- * @param {{ notify?: () => void, log?: (error: unknown) => void }} [options]
- *   Replacements for the notification and the console entry (for tests).
  * @returns {(event: Event) => Promise<void>}
  */
-export function guardHandler(
-  handler,
-  { notify = notifyFailure, log = logFailure } = {}
-) {
+export function guardHandler(handler) {
   return async (event) => {
     try {
       await handler(event);
     } catch (error) {
-      log(error);
+      logFailure(error);
       try {
-        notify();
+        notifyFailure();
       } catch {
         // The console entry above is enough if notifications are unavailable.
       }
