@@ -71,6 +71,7 @@
   "CPR-CHUD.warn.noCombat": "No active combat encounter - start one first.",
   "CPR-CHUD.warn.notYourTurn": "It is not this combatant's turn.",
   "CPR-CHUD.warn.noNetGear": "No equipped cyberdeck or no active netrunning role configured.",
+  "CPR-CHUD.error.actionFailed": "That HUD action failed. Try again, or ask the GM (details are in the console).",
 
   "CPR-CHUD.targeting.choose": "Choose Target",
 

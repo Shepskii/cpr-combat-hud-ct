@@ -14,6 +14,7 @@ import {
 } from "./constants.js";
 import * as Actions from "./actions.js";
 import { isTargeting } from "./targeting.js";
+import { guardHandler } from "./guard.js";
 
 const WOUND_STATE_CSS = {
   notWounded: "ok",
@@ -397,9 +398,12 @@ export default class CPRCombatHUD extends Application {
     const root = html instanceof jQuery ? html[0] : html;
     if (!root) return;
 
-    root.addEventListener("click", (event) => this._onClick(event));
-    root.addEventListener("contextmenu", (event) => this._onContextMenu(event));
-    root.addEventListener("change", (event) => this._onChange(event));
+    root.addEventListener("click", guardHandler((event) => this._onClick(event)));
+    root.addEventListener(
+      "contextmenu",
+      guardHandler((event) => this._onContextMenu(event))
+    );
+    root.addEventListener("change", guardHandler((event) => this._onChange(event)));
 
     const search = root.querySelector(".chud-skill-search");
     if (search) {
